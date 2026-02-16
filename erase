@@ -1,0 +1,11 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    vector<int> v = {1, 5, 7, 4,7,7};
+    v.erase(v.begin(), v.end(), 7);
+
+    for (auto i : v)
+        cout << i << " ";
+    return 0;
+}
